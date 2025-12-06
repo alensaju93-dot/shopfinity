@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopfinity</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #3a3a3a;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .navbar-left a {
+            font-size: 26px;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .navbar-right a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* HERO */
+        .hero {
+            width: 90%;
+            margin: 30px auto;
+            background: linear-gradient(to right, #dbeafe, #bfdbfe);
+            padding: 60px 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            background: #c9c9c9;
+        }
+
+        /* PRODUCT GRID */
+        .category-title {
+            margin-left: 35px;
+            margin-top: 30px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .product-grid {
+            display: flex;
+            gap: 20px;
+            padding: 20px 35px;
+        }
+
+        .product-card {
+            background: white;
+            width: 180px;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 120px;
+            border-radius: 8px;
+            background: #dcdcdc;
+        }
+
+        .product-card h3 {
+            margin-top: 12px;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+
+        .product-card p {
+            margin: 3px 0;
+        }
+
+        .add-btn {
+            margin-top: 8px;
+            background: #dcdcdc;
+            border-radius: 8px;
+            padding: 6px 10px;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #f2f2f2;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            margin: 0 15px;
+            color: #333;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="navbar-left">
+        <a href="/">Shopfinity</a>
+    </div>
+    <div class="navbar-right">
+        <a href="/cart">Cart ({{ cart_count }})</a>
+        <a href="#">Login</a>
+    </div>
+</div>
+
+<!-- CONTENT -->
+{% block content %}{% endblock %}
+
+<!-- FOOTER -->
+<div class="footer">
+    ©2025 Shopfinity. All rights reserved.
+    <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Terms</a>
+        <a href="#">Social</a>
+    </div>
+</div>
+
+</body>
+</html>

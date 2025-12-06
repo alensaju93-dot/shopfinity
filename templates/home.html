@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- HERO SECTION -->
+<div class="hero">
+    <h1>Welcome to Shopfinity</h1>
+    <button onclick="window.location.href='/products'">Shop Now</button>
+</div>
+
+<!-- CATEGORY CARDS -->
+<h2 class="category-title">Shop by Category</h2>
+
+<div class="product-grid">
+
+    <!-- BOOKS -->
+    <a href="/category/Books" style="text-decoration:none; color:inherit;">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400" alt="Books">
+            <h3>Books</h3>
+        </div>
+    </a>
+
+    <!-- CLOTHING -->
+    <a href="/category/Clothing" style="text-decoration:none; color:inherit;">
+        <div class="product-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNp63JOQUbEZl2Ssi75IejQ4Xf7d34BYFFQ&s" alt="Clothing">
+            <h3>Clothing</h3>
+        </div>
+    </a>
+
+    <!-- ELECTRONICS -->
+    <a href="/category/Electronics" style="text-decoration:none; color:inherit;">
+        <div class="product-card">
+    <img src="https://ikonic.com/wp-content/uploads/2023/10/industries-consumer-electronics.jpeg" alt="Electronics">
+            <h3>Electronics</h3>
+        </div>
+    </a>
+
+</div>
+
+
+
+
+{% endblock %}
